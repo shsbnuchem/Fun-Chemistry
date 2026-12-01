@@ -1,0 +1,10 @@
+<title>蓝瓶子</title>
+<author>胡正言 汤梓菽</author>
+<date>2026/11/26</date>
+<tag>有机化学,实验,科普</tag>
+<cover>blogs/illustr/ </cover>
+<header>blogs/illustr/chromium-h.jpg</header>
+<intro>铬是一种价态多样的过渡金属，这次的实验中，他们会给我们带来什么样的“相貌”呢？让我们走进这次“铬种铬样”的实验</intro>
+<main>
+
+</main>
