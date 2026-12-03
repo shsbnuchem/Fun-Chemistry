@@ -2,8 +2,8 @@
 <author>胡正言 汤梓菽</author>
 <date>2026/11/26</date>
 <tag>有机化学,实验,科普</tag>
-<cover>blogs/illustr/ </cover>
-<header>blogs/illustr/ </header>
+<cover>blogs/illustr/blue-c.png</cover>
+<header>blogs/illustr/blue-h.jpg</header>
 <intro>为什么溶液的颜色会在蓝色和无色之间来回变换？这其中的奥秘让我们走进这次的实验来探索吧！</intro>
 <main>
 <b>01 蓝瓶子是什么？</b>
