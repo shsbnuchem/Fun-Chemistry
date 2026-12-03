@@ -2,7 +2,7 @@
 <author>胡正言 廖泽宸</author>
 <date>2026/11/19</date>
 <tag>无机化学,实验,科普</tag>
-<cover>blogs/illustr/ </cover>
+<cover>blogs/illustr/chromium-new-c.png</cover>
 <header>blogs/illustr/chromium-h.jpg</header>
 <intro>铬是一种价态多样的过渡金属，这次的实验中，他们会给我们带来什么样的“相貌”呢？让我们走进这次“铬种铬样”的实验</intro>
 <main>
@@ -54,7 +54,7 @@ CrO<d>3</d>(三氧化铬)、H<d>2</d>SO<d>4</d> -2M(2摩尔每升硫酸)、H<d>2
 用化学方程式解释如下：
 1、铬酸根+氢离子→重铬酸根+水
 <image>blogs/illustr/chromium-5.png[50]</image>
-2、重铬酸根+过氧化氢→过氧化铬（CrO5）+水
+2、重铬酸根+过氧化氢→过氧化铬（CrO<d>5</d>）+水
 <image>blogs/illustr/chromium-6.png[60]</image>
 3、过氧化铬在酸性条件下加速还原成+3价铬离子，而方程式最后产生的氧气也是反应中出现气泡的原因。
 <image>blogs/illustr/chromium-7.png[60]</image>
