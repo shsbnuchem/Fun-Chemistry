@@ -2,8 +2,8 @@
 <author>胡正言 廖泽宸</author>
 <date>2026/12/3</date>
 <tag>有机化学,实验,科普</tag>
-<cover>blogs/illustr/ </cover>
-<header>blogs/illustr/ </header>
+<cover>blogs/illustr/copper-c.png</cover>
+<header>blogs/illustr/copper-h.png</header>
 <intro>你见过炸药爆炸吗？你过年放的鞭炮算一种吧。这一次，化学社将带领同学们亲手制作炸药，不过肯定是被削减很多威力的那一种。</intro>
 <main>
 <b>01 基础概念讲解</b>
@@ -40,8 +40,7 @@ CuSO<d>4</d>·H<d>2</d>O（五水合硫酸铜）、 C<d>6</d>H<d>8</d>O<d>7</d>�
 <image>blogs/illustr/copper-3.png[100]</image>
 
 <b>04 成果展示</b>
-
-
+<image>blogs/illustr/copper-4.png[50]</image>
 
 <b>THE END.</b>
 </main>

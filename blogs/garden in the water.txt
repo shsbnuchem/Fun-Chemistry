@@ -2,8 +2,8 @@
 <date>2026/12/10</date>
 <author>胡正言 汤梓菽</author>
 <tag>无机化学,实验,科普</tag>
-<cover>blogs/illustr/ </cover>
-<header>blogs/illustr/ </header>
+<cover>blogs/illustr/garden-c.png</cover>
+<header>blogs/illustr/garden-h.png</header>
 <intro>你想在水中造一个独属于自己的“花园”吗？这次化学社带大家实现这个愿望。</intro>
 <main>
 <b>01 水中花园是什么？</b>
@@ -13,20 +13,20 @@
 · 仪器准备：
 烧杯、量筒、药匙、镊子
 · 药品准备：
-CuSO<d>4</d>（硫酸铜）、NiSO<d>4</d>（硫酸镍）、CoCl<d>2</d>（氯化钴）、MnCl<d>2</d>（氯化锰）、FeCl<d>3</d>（氯化铁）、CaCl2（氯化钙）
+Na<d>2</d>SiO<d>3</d>（硅酸钠）、CuSO<d>4</d>（硫酸铜）、NiSO<d>4</d>（硫酸镍）、CoCl<d>2</d>（氯化钴）、MnCl<d>2</d>（氯化锰）、FeCl<d>3</d>（氯化铁）、CaCl2（氯化钙）、蒸馏水
 · 实验步骤：
+①配置15%~30%的Na<d>2</d>SiO<d>3</d>溶液
+<u>配置好的溶液应为无色的粘性液体；若硅酸钠无法完全溶解，可以适当加热溶液</u>
+②准备各种金属盐的晶种，简言之就是大一点的颗粒
+③将晶种用镊子轻轻放入盛有硅酸钠溶液的容器底部，放好后不要再动容器。
+<u>如果容器足够大，可以同时放多种晶种进去</u>
 
+<b>03 实验原理</b>
+“水中花园”实验的核心原理是：金属盐与硅酸钠溶液反应生成难溶的彩色硅酸盐胶体，并在固液接触面形成半透膜；渗透压驱动水分子不断渗入膜内，胀破薄膜后金属盐再次接触硅酸钠，如此反复，最终“生长”出枝状或芽状结构。
 
+<b>04成果展示</b>
+成果1：
+<image>blogs/illustr/garden-1.png[30]</image>
 
-
-
-
-
-
-
-
-
-
-
-
+<b>THE END.</b>
 </main>

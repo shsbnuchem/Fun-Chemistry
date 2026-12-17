@@ -16,6 +16,7 @@
 <image>blogs/illustr/chromium-3.png[20]</image>
 +3价铬离子显绿色
 <image>blogs/illustr/chromium-4.jpg[30]</image>
+
 <b>02 本次实验的实验原理</b>
 反应方程式：
 1、铬酸根+氢离子→重铬酸根+水
